@@ -17,7 +17,6 @@ The program will feature a conversation between Maria Ferenc and Havi Dreifuss, 
 
 Read more on the EHRI website: [EHRI Webinar 19 Oct | Book Launch for Maria Ferenc’s “Everyone Asks What Will Happen to Us”](https://www.ehri-project.eu/ehri-webinar-19-oct-book-launch-for-maria-ferencs-everyone-asks-what-will-happen-to-us/)
 
-**You are invited to join this EHRI Webinar on Monday 19 October at 6:00 PM CET by clicking on this Zoom link (please note alternative day and time slot):**
+The book was originally published in Polish by the Jewish Historical Institute and is now available in English open access and for purchase from [the publisher’s webpage](https://cornellpress.cornell.edu/book/9781501789526/everyone-asks-what-will-happen-to-us/#bookTabs=1). 
 
-[https://zoom.us/j/97382779164?pwd=lOvW49hjKK1jP3KIKC29Pqgb5zXaSb.1](https://zoom.us/j/97382779164?pwd=lOvW49hjKK1jP3KIKC29Pqgb5zXaSb.1)  
-Meeting ID: 973 8277 9164 | Passcode: 292693
+You can now watch a [recording of the book launch](https://www.ehri-project.eu/now-available-recording-of-the-book-launch-everyone-asks-what-will-happen-to-us-by-maria-ferenc/), with a conversation between Maria Ferenc and Havi Dreifuss, moderated by Justyna Majewska.

@@ -1,4 +1,12 @@
 ---
+#- id: portal_ehri_cz
+#  title: Portál EHRI-CZ
+#  url: https://portal.ehri.cz/
+#  icon: meeting_room
+#  image: ehri-cz-portal.png
+#  content: |
+#    Jednotný rozcestník propojující více než 1 milion záznamů o obětech holokaustu, transportech, místech perzekuce a archivních dokumentech z českých i zahraničních institucí.
+
 - id: memomap
   title: MemoMap
   links:

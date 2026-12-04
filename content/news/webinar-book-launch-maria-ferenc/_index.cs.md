@@ -17,7 +17,6 @@ Součástí programu webináře bude i rozhovor mezi Marií Ferenc a Havi Dreifu
 
 Více informací najdete na webových stránkách EHRI: [EHRI Webinar 19 Oct | Book Launch for Maria Ferenc’s “Everyone Asks What Will Happen to Us”](https://www.ehri-project.eu/ehri-webinar-19-oct-book-launch-for-maria-ferencs-everyone-asks-what-will-happen-to-us/)
 
-**Webináři se můžete zúčastnit v pondělí 19. října v 18:00 pomocí Zoomu:**
+Kniha byla původně publikována polsky Židovským historickým ústavem, nyní je k dispozici v angličtině v režimu open access na [stránkách nakladatelství](https://cornellpress.cornell.edu/book/9781501789526/everyone-asks-what-will-happen-to-us/?utm_id=97758_v0_s00_e0_tv2&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETBmREl0RjJ1UFdIaENqQW1Qc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH7kNuKQPPuhjtpSHwJby45ZJVS5XmAPgfYakiLG5RVDkIhQQDULOrK45dmJX_aem_2ssb5Oa0WQ-D1V9d0oh1BA#bookTabs=1). 
 
-[https://zoom.us/j/97382779164?pwd=lOvW49hjKK1jP3KIKC29Pqgb5zXaSb.1](https://zoom.us/j/97382779164?pwd=lOvW49hjKK1jP3KIKC29Pqgb5zXaSb.1)  
-Meeting ID: 973 8277 9164 | Passcode: 292693
+Nyní se můžete podívat na [webinář ze záznamu](https://www.ehri-project.eu/now-available-recording-of-the-book-launch-everyone-asks-what-will-happen-to-us-by-maria-ferenc/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETBmREl0RjJ1UFdIaENqQW1Qc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHxJ1dLKv1FXu4IPdLN64nInjS92MDnmVro-iuZi92t8vCP2-ZmxN-Jx00_o8_aem_P607i6TnrP_6ZKwTzQhERQ), kde spolu rozmlouvají Maria Ferenc a Havi Dreifuss a moderuje je Justyna Majewska.

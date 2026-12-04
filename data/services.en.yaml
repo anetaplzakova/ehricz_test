@@ -1,4 +1,12 @@
 ---
+#- id: portal_ehri_cz
+#  title: EHRI-CZ Portal
+#  url: https://portal.ehri.cz/
+#  icon: meeting_room
+#  image: ehri-cz-portal.png
+#  content: |
+#    A unified gateway linking over a million records on Holocaust victims, transports, places of persecution, and archival documents from Czech and international institutions.
+
 - id: memomap
   title: MemoMap
   links:
