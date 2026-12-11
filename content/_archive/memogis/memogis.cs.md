@@ -73,7 +73,7 @@ Zapnutí a vypnutí služby určování polohy je ovládáno pomocí tlačítka 
 
 Projekt Integrace a segregace v prostoru města: dějiny holokaustu v Praze prostřednictvím mobilní webové aplikace (idenifikátor TL01000366) byl podpořen [Technologickou agenturou České republiky](https://www.tacr.cz/) v rámci veřejné soutěže ÉTA 1.
 
-Aplikaci MemoGIS vytvořil [Masarykův ústav a archiv AV ČR](https://www.mua.cas.cz/cs) ve spolupráci s [Institutem Terezínské iniciativy](http://www.terezinstudies.cz) a [Multikulturním centrem Praha](https://mkc.cz/).
+Aplikaci MemoGIS vytvořil [Masarykův ústav a Archiv AV ČR](https://www.mua.cas.cz/cs) ve spolupráci s [Institutem Terezínské iniciativy](http://www.terezinstudies.cz) a [Multikulturním centrem Praha](https://mkc.cz/).
 
 ## Našli jste chybu?
 
