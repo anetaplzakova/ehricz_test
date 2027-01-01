@@ -1,14 +1,8 @@
-#- title: "Nový Portál EHRI-CZ propojuje data o holokaustu a zpřístupňuje příběhy konkrétních lidí"
+﻿#- title: "Nový Portál EHRI-CZ propojuje data o holokaustu a zpřístupňuje příběhy konkrétních lidí"
 #  url: /news/ehri-cz-portal/
 #  date: "27. ledna 2027"
 #  content: |
 #    U příležitosti Mezinárodního dne památky obětí holokaustu představuje EHRI-CZ nový [Portál EHRI-CZ](https://portal.ehri.cz/), který na jednom místě propojuje více než 1 milion záznamů o obětech, transportech, místech perzekuce a archivních dokumentech z českých i zahraničních institucí.
-
-- title: "Konference | 17. výroční konference Centra vizuální historie Malach"
-  url: /news/malach-conference-2027/
-  date: "22. ledna 2027, 9:00"
-  content: |
-    Centrum vizuální historie Malach zve na svou 17. výroční konferenci na MFF UK v Praze. Vystoupí odborníci z partnerských institucí včetně projektu Horizon Europe MEMORISE, GWZO Leipzig či Paideia Institute Sweden a součástí programu bude i vyhlášení vítězů 15. ročníku komiksové soutěže.
 
 - title: "EHRI Newsletter prosinec 2026"
   url: https://contact-manage.com/campaigns/g5jyp8leyk50ewm1kn
@@ -146,7 +140,6 @@
   date: 5. srpna 2026
   content: |
     U příležitosti Pamětního dne romského holokaustu připravilo EHRI na 5. srpna 2026 webinář o perzekuci Romů v období druhé světové války, spojený s představením nové podcastové série.
-
 
 - title: "Analýza potenciálu vzdělávacích aktivit ústavů AV ČR"
   url: /news/analyza-potencialu-vzdelavacich-aktivit/
@@ -317,11 +310,13 @@
   date: 24. 11. 2025, 18.00, Maiselova synagoga, Praha
   content: |
     Historička Hana Kubátová představí svou knihu, která ukazuje, jak se formování slovenského národního státu během druhé světové války propojilo s kolektivní zradou a genocidou.
+
 - title: Vytvoření EHRI-CZ Advisory Board
   url: /news/ehri-cz-advisory-board/
   date: 16. 9. 2025, Masarykův ústav a Archiv AV ČR, Praha
   content: |
     V rámci českého uzlu EHRI vznikl poradní sbor, jehož úkolem je poskytnout zpětnou vazbu k činnosti a službám EHRI-CZ a zároveň posílit propojení infrastruktury s akademickým prostředím.
+
 - title: Mezinárodní konference "Transformations of Shoah Trauma in Post-2000 Literatures"
   url: /news/conference-transformations-of-shoah-trauma/
   date: 5.–6. 11. 2025, Univerzita Palackého, Olomouc
@@ -363,6 +358,7 @@
   content: |
    EHRI-ERIC se v září 2025 oficiálně připojil k Mezinárodní alianci pro připomínku holokaustu (IHRA) jako stálý mezinárodní partner.
    
+
 - title: Daleko od Prahy. Holokaust na Moravě ꟾ Přednáška Benjamina Frommera
   url: /news/lecture-frommer/
   # date: 01. 09. 2025
@@ -375,6 +371,7 @@
   content: |
    Nový příspěvek Hailey Dilman-Sharon a Grety Barakna na EHRI Dokumentovém blogu popisuje, jak propojování mikroarchivů Matatiase Carpa a Wilhelma Fildermana doplňuje poznatky o historii holokaustu v Rumunsku.
    
+
 - title: Nová výzva EHRI-ERIC ꟾ Stipendia Conny Kristel 2025 
   url: https://www.ehri-project.eu/conny-kristel-fellowships/ 
   content: |
@@ -408,12 +405,14 @@
   content: |
    Přednáška německého historika Dirka Rupnowa: Postnacismus – postkolonialismus – postmigrace: Současná debata o paměti holokaustu z cyklu ŽMP a EHRI-CZ „Nové poznatky a prameny k dějinám holokaustu“, se bude konat 29. května, v 19 hod. v auditoriu OVK, Maiselova 15, Praha 1, ve 3. patře. 
   
+
 - title: Přednáška „Osvobození Terezína“
   url: /news/lecture-radana-rutova
   # date: 27. 05. 2025
   content: |
    Dne 3. června od 15 hodin se v přednáškovém sále v Národním archivu (Archivní 2257/4, Praha 4) uskuteční přednáška Radany Rutové, která představí dění v židovském ghettu v Terezíně těsně po jeho osvobození a okolnosti epidemie skvrnitého tyfu.
    
+
 - title: Výzva ꟾ Workshop Nové čtení svědectví o holokaustu
   url: /news/cfp-new-readings-of-holocaust-testimony/
   # date: 20. 05. 2025
@@ -426,12 +425,14 @@
   content: |
    V týdnu od 19.–23. května organizuje Mehrin sérii diskusí pro veřejnost s Dr. Ann M. Altman Ph.D. nazvanou Mé moravské rodinné dědictví.
    
+
 - title: Touha žít ꟾ (Ne)obyčejný příběh Františka Färbera z Kroměříže
   url: /news/desire-to-live/
   #date: 08. 04. 2025
   content: |
     Výstava kreseb inspirovaných životem Františka Färbera (1913–2003), kroměřížského pamětníka holokaustu.
     
+
 - title: Prezentace knihy Andrey Löw
   url: /news/lecture-loew/
   #date: 26. 03. 2025
@@ -444,6 +445,7 @@
   content: |
    Konference Bílá místa židovské Moravy a Vídně proběhne v neděli 6. dubna 2025 v prostorách MUNI na Komenského náměstí 2. (Sál Sira Roger Scrutona).
    
+
 - title: Památník velkomeziříčských obětí holocaustu nominován v anketě Skutek roku 2024 
   url: /news/skutek-roku-2024/
   #date: 19. 03. 2025
@@ -456,6 +458,7 @@
   content: |
    Pozvánka na druhou přednášku z cyklu EHRI-CZ a ŽMP „Nové poznatky a prameny k dějinám holokaustu“, která proběhne 25. března 2025.
    
+
 - title: Výběrové řízení ꟾ Český uzel Evropské infrastruktury pro výzkum holokaustu
   url: https://www.mua.cas.cz/cs/vyberove-rizeni/odborny-pracovnik-odborna-pracovnice-ehri-cz
   #date: 21. 02. 2025
@@ -504,6 +507,7 @@
   content: |
    Historický geografický informační systém promítá na mapu Prahy data o obětech holokaustu a interakci s obyvateli města ve zužujícím se veřejném prostoru.
    
+
 - title: Databáze pronásledovaných | Nové perspektivy výzkumu, vzdělávání a připomínky holokaustu
   url: https://www.ehri.cz/news/workshop-prague/
   #date: 07. 09. 2024
@@ -554,12 +558,14 @@
   content: |
     Svědectví jsou primárním zdrojem informací, které popisují holocaust, nabízejí výpovědi z první ruky a osobní příběhy těch, kteří ho zažili.
     
+
 - title: Nové dokumenty v jidiš vydané v Early Holocaust Testimony Edition
   url: https://early-testimony.ehri-project.eu/
   #date: 21. 02. 2024
   content: |
     EHRI spouští novou sérii svědectví přeživších zaznamenaných před rokem 1960. Early Holocaust Testimony Edition byla rozšířena o unikátní dokumenty psané v jazyce jidiš.
     
+
 - title: Webinář EHRI 20 března | Společnosti pod německou okupací
   url: https://www.ehri-project.eu/next-ehri-webinar-20-march-societies-under-german-occupation
   #date: 21. 02. 2024
@@ -602,6 +608,7 @@
   content: |
     Tento interaktivní workshop vznikl ve spolupraci mezi dvěma nadnárodními evropskými výzkumnými infrastrukturami a kombinuje jazykové technologie s daty o holocaustu.
    
+
 - title: Výzkum holokaustu obohacují mezioborové pohledy i osobní mikropříběhy
   url: https://www.avcr.cz/cs/veda-a-vyzkum/historicke-vedy/Vyzkum-holokaustu-obohacuji-mezioborove-pohledy-i-osobni-mikropribehy/
   #date: 11. 12. 2023
